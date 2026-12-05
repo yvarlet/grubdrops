@@ -134,7 +134,7 @@ func TestSettings_UIDefaults(t *testing.T) {
 	assert.True(t, sum)
 	assert.False(t, auto)
 
-	assert.Error(t, s.SetUILanguage(ctx, "fr"))
+	assert.Error(t, s.SetUILanguage(ctx, "de"))
 	assert.Error(t, s.SetUITheme(ctx, "blue"))
 }
 

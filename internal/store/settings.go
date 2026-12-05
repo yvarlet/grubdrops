@@ -557,13 +557,13 @@ func (s *Settings) SetPriorityMode(ctx context.Context, v string) error {
 	return s.setEnum(ctx, keyPriorityMode, v, "ordered", "ending_soonest")
 }
 
-// UILanguage is the UI and notification language: en, es, zh-CN or tr. Default en.
+// UILanguage is the UI and notification language: en, es, zh-CN, tr or fr. Default en.
 func (s *Settings) UILanguage(ctx context.Context) (string, error) {
-	return s.enumString(ctx, keyUILanguage, "en", "en", "es", "zh-CN", "tr")
+	return s.enumString(ctx, keyUILanguage, "en", "en", "es", "zh-CN", "tr", "fr")
 }
 
 func (s *Settings) SetUILanguage(ctx context.Context, v string) error {
-	return s.setEnum(ctx, keyUILanguage, v, "en", "es", "zh-CN", "tr")
+	return s.setEnum(ctx, keyUILanguage, v, "en", "es", "zh-CN", "tr", "fr")
 }
 
 // UITimeFormat is 24h or 12h. Default 24h.

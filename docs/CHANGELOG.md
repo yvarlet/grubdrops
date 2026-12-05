@@ -4,6 +4,10 @@ All notable changes to GrubDrops.
 
 ## [Unreleased]
 
+### Added
+
+- **French.** The UI and notifications are now available in French (Français). Browsers set to French pick it on the login page; `PUT /api/settings` accepts `language: "fr"`.
+
 ## [2.4.2] — 2026-11-28
 
 ### Added

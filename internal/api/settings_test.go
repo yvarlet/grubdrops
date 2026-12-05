@@ -110,7 +110,7 @@ func TestSettings_PutPartial(t *testing.T) {
 func TestSettings_PutInvalidSavesNothing(t *testing.T) {
 	e := newSettingsEnv(t)
 	for _, body := range []map[string]any{
-		{"theme": "light", "language": "fr"},
+		{"theme": "light", "language": "de"},
 		{"theme": "light", "timezone": "Nowhere/Land"},
 		{"theme": "light", "discord_webhook": "https://evil.example/hook"},
 		{"theme": "light", "time_format": "13h"},

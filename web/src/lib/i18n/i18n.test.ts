@@ -4,7 +4,7 @@ import { matchLang, messages, setLang, t, tn } from './index.svelte';
 beforeEach(() => {
 	setLang('en');
 	messages.en['test.only_en'] = 'only en';
-	for (const l of ['en', 'es', 'zh-CN', 'tr'] as const) {
+	for (const l of ['en', 'es', 'zh-CN', 'tr', 'fr'] as const) {
 		delete messages[l]['test.item.one'];
 		delete messages[l]['test.item.other'];
 	}
@@ -50,5 +50,6 @@ test('matchLang', () => {
 	expect(matchLang(['zh-Hans-CN'])).toBe('zh-CN');
 	expect(matchLang(['es-MX', 'en'])).toBe('es');
 	expect(matchLang(['tr-TR'])).toBe('tr');
-	expect(matchLang(['fr'])).toBe('en');
+	expect(matchLang(['fr-FR'])).toBe('fr');
+	expect(matchLang(['de'])).toBe('en');
 });
